@@ -1,0 +1,386 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1769479853
+icon.svg::CompressedTexture2D::1790880795757653::1769476368::1769478936::1::::<><><>0<>0<>1d558fff71561543e2cf7e0d300c3350<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1769481355
+::res://assets/01_farming/::1769477658
+::res://assets/01_farming/Fantasy Crops/::1769478936
+Fantasy Crops.png::CompressedTexture2D::4281962627419578855::1629236540::1769478936::1::::<><><>0<>0<>ed63c934deff1959e9742e263b3ce9dc<>res://.godot/imported/Fantasy Crops.png-baa367a9dd8cf348cf2b89532de2a1da.ctex::
+License.txt::TextFile::-1::1629396658::0::1::::<><><>0<>0<><>::
+read me.txt::TextFile::-1::1629239126::0::1::::<><><>0<>0<><>::
+::res://assets/01_farming/Farm RPG FREE 16x16 - Tiny Asset Pack/::1735015297
+::res://assets/01_farming/Farm RPG FREE 16x16 - Tiny Asset Pack/Character/::1769478936
+Idle.png::CompressedTexture2D::3004498278936479490::1734378775::1769478936::1::::<><><>0<>0<>4232a3dcab0d8133c825814b9ffd4005<>res://.godot/imported/Idle.png-d62ecd538e0fdf925daa6b106b84c6c0.ctex::
+Walk.png::CompressedTexture2D::5024878135385132873::1734361792::1769478936::1::::<><><>0<>0<>4f4e60f77f52561f1b759c4e8207eeea<>res://.godot/imported/Walk.png-625d38708094a275d682f50fb0e10d08.ctex::
+::res://assets/01_farming/Farm RPG FREE 16x16 - Tiny Asset Pack/Farm Animals/::1769478936
+Baby Chicken Yellow.png::CompressedTexture2D::1927768783618256526::1719103691::1769478936::1::::<><><>0<>0<>3ab3ed74912c3f22ce0fc9780f0c2d3b<>res://.godot/imported/Baby Chicken Yellow.png-cad1f668ae9b34db0747995c474e3724.ctex::
+Chicken Blonde  Green.png::CompressedTexture2D::735402282382714999::1719106556::1769478936::1::::<><><>0<>0<>bcaada08ef73fda0e2a29f6f382df28f<>res://.godot/imported/Chicken Blonde  Green.png-b79e8c517086e2b33aec4dcbae1d7e69.ctex::
+Chicken Red.png::CompressedTexture2D::1379716814669516829::1719023640::1769478936::1::::<><><>0<>0<>1cc84ba5e0bd85eabf94c0ea0e5d1ab5<>res://.godot/imported/Chicken Red.png-5d3d80b89f1159be8b34c39565a0061f.ctex::
+Female Cow Brown.png::CompressedTexture2D::6007868431417599584::1737809610::1769478936::1::::<><><>0<>0<>1db6f240a503af794f4a1c81324bd3fb<>res://.godot/imported/Female Cow Brown.png-3ebe5a6c48ae9ec8c44d1f16557a93a6.ctex::
+Male Cow Brown.png::CompressedTexture2D::2238371061151869166::1728932577::1769478936::1::::<><><>0<>0<>1a2493cde2735dee62313b0115870ed8<>res://.godot/imported/Male Cow Brown.png-57d8fce2acf6cf2e41e9a97904f9d5d5.ctex::
+::res://assets/01_farming/Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/::1769478936
+chest.png::CompressedTexture2D::2126522479895291348::1758918155::1769478936::1::::<><><>0<>0<>3e160cf7b87602b8068ecf07560dafd4<>res://.godot/imported/chest.png-6487995ec8d46af8f845c15e91b000bc.ctex::
+Fence's copiar.png::CompressedTexture2D::4651815088190709137::1730331065::1769478936::1::::<><><>0<>0<>77abd147cd854fe52c7e6c7959c62a4a<>res://.godot/imported/Fence's copiar.png-16c3547f2cfa94238fefa08c28544aa7.ctex::
+House.png::CompressedTexture2D::6765289598930426964::1730331354::1769478936::1::::<><><>0<>0<>6bfb89e6ae06f7c8f7400fdb0a9b8d42<>res://.godot/imported/House.png-5f1972fc86e36b60738d0ff9de9c800a.ctex::
+Interior.png::CompressedTexture2D::1125500017604594080::1752451344::1769478936::1::::<><><>0<>0<>6731c353c6130e3e04cf096ab2d9bf91<>res://.godot/imported/Interior.png-3fa0d83ae572dc7cc3e8fc7b13672130.ctex::
+Maple Tree.png::CompressedTexture2D::561203828313449040::1730331485::1769478936::1::::<><><>0<>0<>695fe6602dcd2d223c0d14bc2f9fc665<>res://.godot/imported/Maple Tree.png-efaf10ac559515324dd14cb4a1c1d0b8.ctex::
+Road copiar.png::CompressedTexture2D::1833246434221835029::1719023412::1769478936::1::::<><><>0<>0<>315ca41e65687cc9ce31fb5a8cfa206a<>res://.godot/imported/Road copiar.png-e65eeb34f9ed3752bb1aa2aeb7fba277.ctex::
+Spring Crops.png::CompressedTexture2D::4599811333240635138::1738355760::1769478936::1::::<><><>0<>0<>fdc99954f0fa9dd4fe175b7543a1fdbc<>res://.godot/imported/Spring Crops.png-8513d5f32f77220b26ec2702f5060cea.ctex::
+::res://assets/01_farming/Farm RPG FREE 16x16 - Tiny Asset Pack/Tileset/::1769478936
+Tileset Spring.png::CompressedTexture2D::5732814428350340473::1749612982::1769478936::1::::<><><>0<>0<>0b138d139c71b8b41a6f093bb480c739<>res://.godot/imported/Tileset Spring.png-6e3bf59d650d03631eb5e4ef51fc3415.ctex::
+::res://assets/assets-placeholder/::1768824671
+::res://assets/assets-placeholder/audio/::1768824671
+::res://assets/assets-placeholder/audio/music/::1768824671
+::res://assets/assets-placeholder/audio/sfx/::1768824671
+::res://assets/assets-placeholder/effects/::1769479392
+Dead.png::CompressedTexture2D::5107872848249673650::1768824671::1769479392::1::::<><><>0<>0<>7528b94682b65b5b2382003ff360d935<>res://.godot/imported/Dead.png-d80f4b4a73138dd11fa26e9497cbd560.ctex::
+::res://assets/assets-placeholder/environment/::1768824671
+::res://assets/assets-placeholder/environment/animated_tiles/::1768824671
+::res://assets/assets-placeholder/environment/props/::1768824671
+::res://assets/assets-placeholder/environment/props/clouds/::1768824671
+::res://assets/assets-placeholder/environment/textures/::1768824671
+::res://assets/assets-placeholder/environment/tilesheets/::1769479392
+NavMeshPainter.png::CompressedTexture2D::1212233456495996055::1768824671::1769479392::1::::<><><>0<>0<>997402ce2dea9e202b5c24b8e619af39<>res://.godot/imported/NavMeshPainter.png-593deb5b6e8691d0aaeae9d734b69cd7.ctex::
+Props.png::CompressedTexture2D::4372110041334809551::1768824671::1769479392::1::::<><><>0<>0<>983a244beedd1ba1f0b72852d48a3e95<>res://.godot/imported/Props.png-f7ef0a34b0df9dfbadc29aab69073fc6.ctex::
+::res://assets/assets-placeholder/fonts/::1769479392
+PirataOne-Regular.ttf::FontFile::8966069528080586127::1768824671::1769479392::1::::<><><>0<>0<>de2f9255f9ebc484db26ba11cf6aa016<>res://.godot/imported/PirataOne-Regular.ttf-0035b51e7fdc010467ed0b0698e15fcd.fontdata::
+::res://assets/assets-placeholder/sprites/::1768824671
+::res://assets/assets-placeholder/sprites/enemies/::1769479393
+Warrior_Red.png::CompressedTexture2D::7741404184172505113::1768824671::1769479393::1::::<><><>0<>0<>ea548a2a4e459ec8c9f5fddf58d97c22<>res://.godot/imported/Warrior_Red.png-b04b5c60eabf36714793e7ec59533466.ctex::
+::res://assets/assets-placeholder/sprites/player/::1769479393
+Warrior_Blue.png::CompressedTexture2D::2012988872895919046::1768824671::1769479393::1::::<><><>0<>0<>3f1263985e379b3fb8a9cd1868494917<>res://.godot/imported/Warrior_Blue.png-0093897cb21e976ed77a7e8d7d80463c.ctex::
+::res://assets/assets-placeholder/ui/::1768824671
+::res://assets/assets-placeholder/ui/art/::1768824671
+::res://assets/assets-placeholder/ui/buttons/::1769479392
+Button_Blue_3Slides.png::CompressedTexture2D::4127287426162927102::1768824671::1769479392::1::::<><><>0<>0<>7f689be0422fc6c3d9b225a5ce64877a<>res://.godot/imported/Button_Blue_3Slides.png-39054c84e1fd14c6c77627bc8a828d9b.ctex::
+Button_Blue_3Slides_Pressed.png::CompressedTexture2D::2217054996885337736::1768824671::1769479392::1::::<><><>0<>0<>98af36dee766ab5c2f116021923c4ec4<>res://.godot/imported/Button_Blue_3Slides_Pressed.png-daf95ac524820094de99e3d1142b509c.ctex::
+Button_Hover_3Slides.png::CompressedTexture2D::9144239598637180069::1768824671::1769479392::1::::<><><>0<>0<>0ca8125804ab6f2e9694c5e4a7307c1a<>res://.godot/imported/Button_Hover_3Slides.png-142de0c3036b64eafccbba0138ec9173.ctex::
+::res://assets/assets-placeholder/ui/elements/::1769479392
+Banner_Connection_Up.png::CompressedTexture2D::4737595043663113547::1768824671::1769479392::1::::<><><>0<>0<>3852cf4dd10cf26ac1321a9a18075e5b<>res://.godot/imported/Banner_Connection_Up.png-682466ee56c70973d9e1d0fff069f232.ctex::
+Carved_3Slides.png::CompressedTexture2D::8089644505030939135::1768824671::1769479392::1::::<><><>0<>0<>7187e11ed85c8c934eafeae3dbc48f72<>res://.godot/imported/Carved_3Slides.png-d5e350890332aab6b23cbb9f122b4d77.ctex::
+Carved_9Slides.png::CompressedTexture2D::733370080034952410::1768824671::1769479392::1::::<><><>0<>0<>8c673a0bf482d60ec8bcb1c8d278c883<>res://.godot/imported/Carved_9Slides.png-cc8def7069b3ec3adf665ff6a9a744de.ctex::
+::res://assets/assets-placeholder/ui/icons/::1768824671
+::res://assets/kenney_medieval-rts/::1769481318
+License.txt::TextFile::-1::1470845880::0::1::::<><><>0<>0<><>::
+Preview.png::CompressedTexture2D::7959577791027001453::1470847210::1769481358::1::::<><><>0<>0<>005697dd7be2df9cc3ac95fc921030dc<>res://.godot/imported/Preview.png-12c8ce3486e02b4bb66b49c96e771480.ctex::
+Preview_KenneyNL.png::CompressedTexture2D::3272777955865741196::1470847208::1769481358::1::::<><><>0<>0<>a373c2f1aae58425144dec3882dffd18<>res://.godot/imported/Preview_KenneyNL.png-020d274cd38ff89fbbfbbdd50494add7.ctex::
+Sample.png::CompressedTexture2D::7254820412728702847::1470847526::1769481358::1::::<><><>0<>0<>5ba3d8346ea3fbf54f31de22d4c583c7<>res://.godot/imported/Sample.png-d9a785dd5cea4bb850a2de864ea6b3a8.ctex::
+::res://assets/kenney_medieval-rts/PNG/::1470846378
+::res://assets/kenney_medieval-rts/PNG/Default size/::1470846528
+::res://assets/kenney_medieval-rts/PNG/Default size/Environment/::1470846766
+medievalEnvironment_01.png::CompressedTexture2D::984851567319872153::1470846318::1769481358::1::::<><><>0<>0<>481677713a68380fc04646544303222c<>res://.godot/imported/medievalEnvironment_01.png-38692885df29e452ce43500ed0ca1ddd.ctex::
+medievalEnvironment_02.png::CompressedTexture2D::4004417584572946337::1470846318::1769481358::1::::<><><>0<>0<>aa9a0327eed58062a8d9d9367badfd95<>res://.godot/imported/medievalEnvironment_02.png-ea77fc58d70baa7c858aee698b8a1806.ctex::
+medievalEnvironment_03.png::CompressedTexture2D::490659694201375816::1470846318::1769481358::1::::<><><>0<>0<>d861280e828b7d99d6754e7a62bedece<>res://.godot/imported/medievalEnvironment_03.png-4471698a01728e72c43775a4ef6b7573.ctex::
+medievalEnvironment_04.png::CompressedTexture2D::1365938851886497543::1470846318::1769481358::1::::<><><>0<>0<>c897bf4f30063a9507c5a5e0d745badf<>res://.godot/imported/medievalEnvironment_04.png-ff54cf97c04e17668b7ca4a399cd8222.ctex::
+medievalEnvironment_05.png::CompressedTexture2D::8755201443625209792::1470846318::1769481358::1::::<><><>0<>0<>e71b3ae3a8d164e335c00e9d8aa350f5<>res://.godot/imported/medievalEnvironment_05.png-e355e1d15619ed2131724cd55754eead.ctex::
+medievalEnvironment_06.png::CompressedTexture2D::4249732031076336492::1470846318::1769481358::1::::<><><>0<>0<>123557f324aecbe95247eb77dc957a6c<>res://.godot/imported/medievalEnvironment_06.png-9dc6a9fff39f48bd8dc03a495bef7e3b.ctex::
+medievalEnvironment_07.png::CompressedTexture2D::2627749772822388023::1470846320::1769481358::1::::<><><>0<>0<>11d3ca411134ffc348e946672dd5a229<>res://.godot/imported/medievalEnvironment_07.png-c33b8fac463395811e131293fd8bbfe7.ctex::
+medievalEnvironment_08.png::CompressedTexture2D::8200520404556971335::1470846320::1769481358::1::::<><><>0<>0<>30ddbc484161bb6c4cd5862d502921bb<>res://.godot/imported/medievalEnvironment_08.png-0e71b50b12186ff4c5c93d09fb35ba6b.ctex::
+medievalEnvironment_09.png::CompressedTexture2D::3379831925878776801::1470846320::1769481358::1::::<><><>0<>0<>e41f3b3d1307a30e30fc5985db52fddc<>res://.godot/imported/medievalEnvironment_09.png-0df03c69dbc47386fdb8e022c15fca20.ctex::
+medievalEnvironment_10.png::CompressedTexture2D::5778439740859031623::1470846320::1769481358::1::::<><><>0<>0<>b2a0129b6946f664b394acd628c78eee<>res://.godot/imported/medievalEnvironment_10.png-0a25d32f054484174a6b3c3d494b4d80.ctex::
+medievalEnvironment_11.png::CompressedTexture2D::270658729839156307::1470846320::1769481358::1::::<><><>0<>0<>d75b29d0ebebb2b5a6bea10011e033eb<>res://.godot/imported/medievalEnvironment_11.png-9aa233eac977b7705363b79f558cacb8.ctex::
+medievalEnvironment_12.png::CompressedTexture2D::355189473715117771::1470846320::1769481358::1::::<><><>0<>0<>46cd98156c2f4cb31b638c8f4eed5ae0<>res://.godot/imported/medievalEnvironment_12.png-d8d421e633f61354ed85c69f1340c157.ctex::
+medievalEnvironment_13.png::CompressedTexture2D::1091975273493335102::1470846320::1769481358::1::::<><><>0<>0<>072e6b59cccade9695c87441e93b627e<>res://.godot/imported/medievalEnvironment_13.png-2ca9c6d6550663b2432ab77cd209ba82.ctex::
+medievalEnvironment_14.png::CompressedTexture2D::6291160352865310230::1470846320::1769481358::1::::<><><>0<>0<>6142ca6e41b3ab97d803ffa7c40fb040<>res://.godot/imported/medievalEnvironment_14.png-29fc110262cd420e101b4427a366d91a.ctex::
+medievalEnvironment_15.png::CompressedTexture2D::7081742687504668257::1470846320::1769481358::1::::<><><>0<>0<>d7cfacaf08c62aa51677849bc3ba7540<>res://.godot/imported/medievalEnvironment_15.png-902d459e37a8b5027636ebd428f80691.ctex::
+medievalEnvironment_16.png::CompressedTexture2D::3896727588152066120::1470846320::1769481358::1::::<><><>0<>0<>6e5361afe9c6ad0bf3149700b36bce60<>res://.godot/imported/medievalEnvironment_16.png-cd580130e5190e9c1b019cf40f1b2c30.ctex::
+medievalEnvironment_17.png::CompressedTexture2D::257378909892521756::1470846320::1769481358::1::::<><><>0<>0<>81047f1043d7a3c4f62d7f5c3d2241e8<>res://.godot/imported/medievalEnvironment_17.png-747ecb204074891445948abd36da4bb8.ctex::
+medievalEnvironment_18.png::CompressedTexture2D::3311374981703592832::1470846320::1769481358::1::::<><><>0<>0<>b921fff4ad4ca8cbd27d4e65aa90787c<>res://.godot/imported/medievalEnvironment_18.png-c8d955e6d8f467e89627cc24515e8fa7.ctex::
+medievalEnvironment_19.png::CompressedTexture2D::978376048898346701::1470846320::1769481358::1::::<><><>0<>0<>d64ab4cd621ec7bfaf468ec702f65178<>res://.godot/imported/medievalEnvironment_19.png-daa7df86bf82e33993f206d5adee43b8.ctex::
+medievalEnvironment_20.png::CompressedTexture2D::8860544366978948535::1470846320::1769481358::1::::<><><>0<>0<>d5436e07a62f436a0fb26dbc6cb9c7bc<>res://.godot/imported/medievalEnvironment_20.png-2f61b8bf295c27e3e03878af10c73eea.ctex::
+medievalEnvironment_21.png::CompressedTexture2D::3356936361660723269::1470846320::1769481358::1::::<><><>0<>0<>077062de1d2a11cf05928bb2c597fc95<>res://.godot/imported/medievalEnvironment_21.png-fa2f60bfbf5576afea021d9215f8c4e2.ctex::
+::res://assets/kenney_medieval-rts/PNG/Default size/Structure/::1470846700
+medievalStructure_01.png::CompressedTexture2D::7796815295316231160::1470846318::1769481358::1::::<><><>0<>0<>9d2546f3085fc29c02fe95216d8e627d<>res://.godot/imported/medievalStructure_01.png-fc588aad735070b3dbcd2bb201e50e34.ctex::
+medievalStructure_02.png::CompressedTexture2D::7173930630339422348::1470846318::1769481358::1::::<><><>0<>0<>814655497b7f2def4e675c697c780700<>res://.godot/imported/medievalStructure_02.png-4dd2ea8c7f1bb2ad38eb1a8076cdcf00.ctex::
+medievalStructure_03.png::CompressedTexture2D::2423158357666576509::1470846318::1769481358::1::::<><><>0<>0<>8937402434eba8742557edc68eb36225<>res://.godot/imported/medievalStructure_03.png-7b51f9c732a651f80147b46a2773ee0b.ctex::
+medievalStructure_04.png::CompressedTexture2D::6116143209641764715::1470846318::1769481358::1::::<><><>0<>0<>78bea16c68e36bad8d49d3139aec041e<>res://.godot/imported/medievalStructure_04.png-7cec9a7395dcdd08caad0ed5ac3f0855.ctex::
+medievalStructure_05.png::CompressedTexture2D::1771772127710342819::1470846318::1769481358::1::::<><><>0<>0<>088ccd4353b6cd1a3a1a85e3108eb521<>res://.godot/imported/medievalStructure_05.png-0082a294e9c8a4eb8fe877877581bfb0.ctex::
+medievalStructure_06.png::CompressedTexture2D::2998717874991248399::1470846318::1769481358::1::::<><><>0<>0<>dc47b8cbff2d19d53efb7bf03bd498bf<>res://.godot/imported/medievalStructure_06.png-0b2435076bdaa7e2a4e7c3fdd187a26d.ctex::
+medievalStructure_07.png::CompressedTexture2D::674031799656955348::1470846318::1769481358::1::::<><><>0<>0<>73da4535004d85ecd1996acc13b9f05f<>res://.godot/imported/medievalStructure_07.png-9b699a7bf258cf90dccb4e99f5bd787e.ctex::
+medievalStructure_08.png::CompressedTexture2D::7069118450746574002::1470846318::1769481358::1::::<><><>0<>0<>50db5ea1d88ffc8f0d89f5e662ddfac1<>res://.godot/imported/medievalStructure_08.png-f93b69293beb7d560319be9dcd9392bb.ctex::
+medievalStructure_09.png::CompressedTexture2D::7153391593077769105::1470846318::1769481358::1::::<><><>0<>0<>9669f66c13d313ba28861e137ada6bb4<>res://.godot/imported/medievalStructure_09.png-d253886be81f6018ad52dd1f68ce8c98.ctex::
+medievalStructure_10.png::CompressedTexture2D::7081863313805818504::1470846318::1769481358::1::::<><><>0<>0<>b62a93c813fbd07591b01dbb467a0418<>res://.godot/imported/medievalStructure_10.png-efecca92ab05da4b0be86b26ee1b8f8f.ctex::
+medievalStructure_11.png::CompressedTexture2D::4370354733166726441::1470846318::1769481358::1::::<><><>0<>0<>6a048d80d743d00e152379619cdcaebe<>res://.godot/imported/medievalStructure_11.png-c9553f76d23ab9c7554d41979ca9c63a.ctex::
+medievalStructure_12.png::CompressedTexture2D::3036593854725217426::1470846318::1769481358::1::::<><><>0<>0<>cddb873136e82d6b24cf206e195ab6da<>res://.godot/imported/medievalStructure_12.png-16df669b10875eb2e5a5e2f7c8fe917f.ctex::
+medievalStructure_13.png::CompressedTexture2D::6845816251685707522::1470846320::1769481358::1::::<><><>0<>0<>942c403c53097af39536205de632ed57<>res://.godot/imported/medievalStructure_13.png-6f740342a96b7e1ef84f8eb02a751490.ctex::
+medievalStructure_14.png::CompressedTexture2D::597293863917670308::1470846320::1769481358::1::::<><><>0<>0<>3c9d66fd76d547d55506de65fe5d6d29<>res://.godot/imported/medievalStructure_14.png-8c18a546992e17fdc24dc7b6cf0e0682.ctex::
+medievalStructure_15.png::CompressedTexture2D::7309538224047938250::1470846320::1769481358::1::::<><><>0<>0<>b73d4f158f7ff1c8ce179b4d93eca967<>res://.godot/imported/medievalStructure_15.png-a4b61d3c98c67e26970321aa95867ec6.ctex::
+medievalStructure_16.png::CompressedTexture2D::809346141497369907::1470846320::1769481358::1::::<><><>0<>0<>f3ced5f2e521ca92f9a783c53d486f64<>res://.godot/imported/medievalStructure_16.png-c893da01b42d4f853c6e34eafa3a3eb2.ctex::
+medievalStructure_17.png::CompressedTexture2D::8104556972367744905::1470846320::1769481358::1::::<><><>0<>0<>adeb77bc50bb866a07e830bbece9ef3b<>res://.godot/imported/medievalStructure_17.png-ebe64f9b956ecd94f02269342dfd0d64.ctex::
+medievalStructure_18.png::CompressedTexture2D::3286583705455689877::1470846320::1769481358::1::::<><><>0<>0<>7a1f5ab15f37cf2cfba1c1fe41107b11<>res://.godot/imported/medievalStructure_18.png-40256f167db98a7c4f34096692051970.ctex::
+medievalStructure_19.png::CompressedTexture2D::3022418539977304922::1470846320::1769481358::1::::<><><>0<>0<>5769d29405a8be64da812a1327f6ce40<>res://.godot/imported/medievalStructure_19.png-33def83de4a725edb765513adb93137e.ctex::
+medievalStructure_20.png::CompressedTexture2D::7358168829354934577::1470846320::1769481358::1::::<><><>0<>0<>e1aaa5882e7c17fa98bf4c7392c7b798<>res://.godot/imported/medievalStructure_20.png-7b353166b5b9e6c37f9d193b6ad03993.ctex::
+medievalStructure_21.png::CompressedTexture2D::1432130071361223664::1470846320::1769481358::1::::<><><>0<>0<>af1fc0104df5cb9c752a626ccbcd1619<>res://.godot/imported/medievalStructure_21.png-21aaefa0424efdf637ff22349e9e32f6.ctex::
+medievalStructure_22.png::CompressedTexture2D::5431222422922014992::1470846320::1769481358::1::::<><><>0<>0<>2de2149edb4e1602e0c248d5364c2ebc<>res://.godot/imported/medievalStructure_22.png-a9aa718ca157223339cc26741d566e7d.ctex::
+medievalStructure_23.png::CompressedTexture2D::2407740520416118514::1470846318::1769481358::1::::<><><>0<>0<>5ac06dd1110aeef8e73c31dea4d91879<>res://.godot/imported/medievalStructure_23.png-c3037f37f436d38be7b342a0e02a179c.ctex::
+::res://assets/kenney_medieval-rts/PNG/Default size/Tile/::1470846710
+medievalTile_01.png::CompressedTexture2D::8417381085710906276::1470846318::1769481358::1::::<><><>0<>0<>827a4bb0081ebc0241d157de81e136c3<>res://.godot/imported/medievalTile_01.png-b3768b11784ff7c779bde4b8d5db3611.ctex::
+medievalTile_02.png::CompressedTexture2D::1814131590450049540::1470846318::1769481358::1::::<><><>0<>0<>f0d0a32528a9e1453220bdef133a810b<>res://.godot/imported/medievalTile_02.png-9f81765c4aca6ca236562169b1180539.ctex::
+medievalTile_03.png::CompressedTexture2D::2318550842686149461::1470846318::1769481358::1::::<><><>0<>0<>cad2d3ec9e30d5456c061f0be733bead<>res://.godot/imported/medievalTile_03.png-3980c8740608a0e1729d8482f559e214.ctex::
+medievalTile_04.png::CompressedTexture2D::3640776134927597515::1470846318::1769481358::1::::<><><>0<>0<>0879d154bac6b40b52a958f6adccab29<>res://.godot/imported/medievalTile_04.png-5ac8554d1b78a31b79a5fd83607a1805.ctex::
+medievalTile_05.png::CompressedTexture2D::6382023119617136496::1470846318::1769481358::1::::<><><>0<>0<>5b41cb6441a00e7f3fbc2779654d54db<>res://.godot/imported/medievalTile_05.png-619e0e15cbfc99b13b480ab7679e3df1.ctex::
+medievalTile_06.png::CompressedTexture2D::8317016541656663171::1470846318::1769481358::1::::<><><>0<>0<>b776966af7e3fc47d520b1cf17d53b1c<>res://.godot/imported/medievalTile_06.png-92651cbe6ac0098b902ee0cf64689da8.ctex::
+medievalTile_07.png::CompressedTexture2D::1664591134582836209::1470846318::1769481358::1::::<><><>0<>0<>73f49befcceea2977b7b1a00eec23cc8<>res://.godot/imported/medievalTile_07.png-a59d4ed7e60c1f658be78a8f9e3245fb.ctex::
+medievalTile_08.png::CompressedTexture2D::6533007673593657350::1470846318::1769481358::1::::<><><>0<>0<>94bab6c531a7c2032a89073fd5893be1<>res://.godot/imported/medievalTile_08.png-52d0b3343205beb36a765eac02ee55e8.ctex::
+medievalTile_09.png::CompressedTexture2D::3241637802149366571::1470846318::1769481358::1::::<><><>0<>0<>ba60e362925a983901dbe3fe3e08766d<>res://.godot/imported/medievalTile_09.png-715a626d562d6a6d2fdd1b4a24181333.ctex::
+medievalTile_10.png::CompressedTexture2D::8178198055957712529::1470846318::1769481358::1::::<><><>0<>0<>f425a9e6393019c916dff7ab807c3a7f<>res://.godot/imported/medievalTile_10.png-648705b2056b1b515ee630082d47af27.ctex::
+medievalTile_11.png::CompressedTexture2D::7364662301886176391::1470846318::1769481358::1::::<><><>0<>0<>8c036ca183f288df12a55159ec479287<>res://.godot/imported/medievalTile_11.png-f4dd06dda2a030d1316e13ca7d3f97c5.ctex::
+medievalTile_12.png::CompressedTexture2D::9185640403172008262::1470846318::1769481358::1::::<><><>0<>0<>2cf0f737782d203ff6a408573adc7868<>res://.godot/imported/medievalTile_12.png-e5bcb8fdf600eece7643d789e10296e3.ctex::
+medievalTile_13.png::CompressedTexture2D::3855867465480993835::1470846318::1769481358::1::::<><><>0<>0<>6863bce079c4c652864fc64430b67f07<>res://.godot/imported/medievalTile_13.png-79c013b56aa9c9ead5d84f1d836a4bd9.ctex::
+medievalTile_14.png::CompressedTexture2D::6210897325246994444::1470846318::1769481358::1::::<><><>0<>0<>68ac78a5576b2bd35f686b892f8aa762<>res://.godot/imported/medievalTile_14.png-7a3479040afb846c849571e5102222d7.ctex::
+medievalTile_15.png::CompressedTexture2D::2141757770117693604::1470846318::1769481358::1::::<><><>0<>0<>02f0b1a32d0976386de315b8be03922d<>res://.godot/imported/medievalTile_15.png-91f2ba2fe7207b08dfe022066240eae7.ctex::
+medievalTile_16.png::CompressedTexture2D::5207058451229147709::1470846318::1769481358::1::::<><><>0<>0<>d744c50b6602e3a1953cd0bc1c663505<>res://.godot/imported/medievalTile_16.png-d7c4c0e39826a6a986793359ea36f4bb.ctex::
+medievalTile_17.png::CompressedTexture2D::7335138438017797350::1470846318::1769481358::1::::<><><>0<>0<>f1dd5728d43ae6c7d54738f37dba1d7d<>res://.godot/imported/medievalTile_17.png-7c3ecdfa0967763c4b86524fad5793d1.ctex::
+medievalTile_18.png::CompressedTexture2D::7114438076595015422::1470846318::1769481358::1::::<><><>0<>0<>1c76d26d932052dee1fcae5bb1a5aa1a<>res://.godot/imported/medievalTile_18.png-95b721ee80b5d79a5e0f76a068a5073b.ctex::
+medievalTile_19.png::CompressedTexture2D::9220462582439149829::1470846318::1769481358::1::::<><><>0<>0<>967bf426551085c743bbb15d02db5a77<>res://.godot/imported/medievalTile_19.png-5c4320cc33b4a1c8a3f428b5a7facf51.ctex::
+medievalTile_20.png::CompressedTexture2D::3744551293202328263::1470846318::1769481358::1::::<><><>0<>0<>1c43e7e76b26f5dd672c0cbd45dfa802<>res://.godot/imported/medievalTile_20.png-ba4695df3d6a58c88ee9b0247cb7488c.ctex::
+medievalTile_21.png::CompressedTexture2D::6737856607529231445::1470846318::1769481358::1::::<><><>0<>0<>c134fbda0b9e04dcd707cad87f5c7d43<>res://.godot/imported/medievalTile_21.png-deefb47951c5080723b0b7ae05dfad7e.ctex::
+medievalTile_22.png::CompressedTexture2D::6524723236503315219::1470846318::1769481359::1::::<><><>0<>0<>8e455872a831d876d601930c8c22402d<>res://.godot/imported/medievalTile_22.png-23e01b7b2ca47263ad4cb543905cf8ea.ctex::
+medievalTile_23.png::CompressedTexture2D::5321374526633964194::1470846318::1769481359::1::::<><><>0<>0<>5a3132d546b4ac33648a181fb59026f8<>res://.godot/imported/medievalTile_23.png-f4b6cea6e19a00226562699e02d84610.ctex::
+medievalTile_24.png::CompressedTexture2D::2986637372407175279::1470846318::1769481359::1::::<><><>0<>0<>1e7dfa115a9d932802fe17063599a148<>res://.godot/imported/medievalTile_24.png-c1a7c5bdd2f18e8a3a1c1513820ea7f9.ctex::
+medievalTile_25.png::CompressedTexture2D::4550043922825248755::1470846318::1769481359::1::::<><><>0<>0<>510f89439f4637c544ce3fd69a1e48bb<>res://.godot/imported/medievalTile_25.png-32b174d042de1cfcf366fbd35be86ff3.ctex::
+medievalTile_26.png::CompressedTexture2D::1007864643665278405::1470846318::1769481359::1::::<><><>0<>0<>8daa68bd8ad863b130ce6eb1168dfa2d<>res://.godot/imported/medievalTile_26.png-bcd11701f1823a03dc4726799e765f01.ctex::
+medievalTile_27.png::CompressedTexture2D::6512349245194778321::1470846318::1769481359::1::::<><><>0<>0<>6f505e50498b134cbcb6b90c81bd3d77<>res://.godot/imported/medievalTile_27.png-1f9a6f0e542bea1026488f893b180b54.ctex::
+medievalTile_28.png::CompressedTexture2D::7566145235483881941::1470846318::1769481359::1::::<><><>0<>0<>12b189b8e9ba402fe81529a4c49e85ea<>res://.godot/imported/medievalTile_28.png-447d6060b5ee4bd2181702ead6e27f28.ctex::
+medievalTile_29.png::CompressedTexture2D::8287162814881398738::1470846318::1769481359::1::::<><><>0<>0<>4c356c62848d0f27a3999c0cd2f2b026<>res://.godot/imported/medievalTile_29.png-7707925290533911091f6eed5977e3f4.ctex::
+medievalTile_30.png::CompressedTexture2D::3283958930620891984::1470846318::1769481359::1::::<><><>0<>0<>be9c645d8d669e55be2db76817a34e02<>res://.godot/imported/medievalTile_30.png-0492b058865bae6471b7c9079d50847b.ctex::
+medievalTile_31.png::CompressedTexture2D::8617875938495660160::1470846318::1769481359::1::::<><><>0<>0<>ffacd5d1cdf67b0a2f5f88a664c8e3b5<>res://.godot/imported/medievalTile_31.png-7dcb01a212e7ab67439af331f324dd2c.ctex::
+medievalTile_32.png::CompressedTexture2D::3778973243694389943::1470846318::1769481359::1::::<><><>0<>0<>7c4723c1fb07186d7db173ee8aeefc6c<>res://.godot/imported/medievalTile_32.png-895f795900fefe0df5f7001343ac63d1.ctex::
+medievalTile_33.png::CompressedTexture2D::3606575208266860161::1470846318::1769481359::1::::<><><>0<>0<>499981fbe9b62a7266b16fc58c738618<>res://.godot/imported/medievalTile_33.png-50764a3e91cb5bb46cbf5e2483ca5a12.ctex::
+medievalTile_34.png::CompressedTexture2D::3593697309032196351::1470846318::1769481359::1::::<><><>0<>0<>2edd35c787cf62a9ae332ed9ab0f392a<>res://.godot/imported/medievalTile_34.png-7c5f7392e036daa2d58f994ed7ab7dc6.ctex::
+medievalTile_35.png::CompressedTexture2D::3365672359204844174::1470846318::1769481359::1::::<><><>0<>0<>07ac433ad772c5a83e1d5d4c4f8aab56<>res://.godot/imported/medievalTile_35.png-c18596c501211c4a5fb10f798a18ff48.ctex::
+medievalTile_36.png::CompressedTexture2D::1500682156180665307::1470846318::1769481359::1::::<><><>0<>0<>bb46e15e7cef341ac0acfc2be9f5e609<>res://.godot/imported/medievalTile_36.png-423a3429c4cc5b49f393662fb05a57a0.ctex::
+medievalTile_37.png::CompressedTexture2D::558552560729636795::1470846318::1769481359::1::::<><><>0<>0<>0f00bf30d0a6b563b7f4d23e0472e5c9<>res://.godot/imported/medievalTile_37.png-20bca7ed71ceb8517ed0fa50e57d91f6.ctex::
+medievalTile_38.png::CompressedTexture2D::2174823332529220437::1470846318::1769481359::1::::<><><>0<>0<>9f576482fbbfa17a40ecf7080be0773e<>res://.godot/imported/medievalTile_38.png-135535c817e66384a5bd5cbd26549232.ctex::
+medievalTile_39.png::CompressedTexture2D::5767102637867512748::1470846318::1769481359::1::::<><><>0<>0<>d319e9e233832bb662c42eb5bcd81018<>res://.godot/imported/medievalTile_39.png-7753ad949242c9b2046294955a7f616b.ctex::
+medievalTile_40.png::CompressedTexture2D::4022643806498431198::1470846318::1769481359::1::::<><><>0<>0<>d3f8753f985f8f25e584d638cc175d1c<>res://.godot/imported/medievalTile_40.png-402ee48fb9fd9599df17cb326ec976fd.ctex::
+medievalTile_41.png::CompressedTexture2D::8406908907718065297::1470846318::1769481359::1::::<><><>0<>0<>13117153d873632e30ffddce7bf10238<>res://.godot/imported/medievalTile_41.png-6f100eb39f64d5c49954a3a0470fe4b8.ctex::
+medievalTile_42.png::CompressedTexture2D::7850706977586176400::1470846318::1769481359::1::::<><><>0<>0<>9c152b12de47695805ff76e5bb2f59b8<>res://.godot/imported/medievalTile_42.png-f476af2e40ad8e48392f4ae01b9f377b.ctex::
+medievalTile_43.png::CompressedTexture2D::854092303821171405::1470846318::1769481359::1::::<><><>0<>0<>2730da004588d86e947682654b366cc2<>res://.godot/imported/medievalTile_43.png-0e595bdc3e2d75b3c3820ea3f144d65e.ctex::
+medievalTile_44.png::CompressedTexture2D::5057716148122945928::1470846318::1769481359::1::::<><><>0<>0<>28d9cd4f098017b87c96aac4da20fc5e<>res://.godot/imported/medievalTile_44.png-d9eb6c5dfc6f158a44ed2df8fcf1300b.ctex::
+medievalTile_45.png::CompressedTexture2D::4964259558587392340::1470846320::1769481359::1::::<><><>0<>0<>9a085c328827079c8b613c0c0e828913<>res://.godot/imported/medievalTile_45.png-78c68147c1ed870160ffec687b8daa52.ctex::
+medievalTile_46.png::CompressedTexture2D::3375596016987185482::1470846320::1769481359::1::::<><><>0<>0<>8e464711dc326281b80cb51cdcb34b42<>res://.godot/imported/medievalTile_46.png-46d5a436b98f9187ce4ac156b63f307c.ctex::
+medievalTile_47.png::CompressedTexture2D::7389008728368267844::1470846320::1769481359::1::::<><><>0<>0<>a096c31a79cf6e4a766b8fc0b4d2678f<>res://.godot/imported/medievalTile_47.png-6d85c23e505b88b1a81680de640facd0.ctex::
+medievalTile_48.png::CompressedTexture2D::7319792426717774019::1470846320::1769481359::1::::<><><>0<>0<>e2ce849ac3771d1dec53bf86308df28e<>res://.godot/imported/medievalTile_48.png-4cf1a35c8faa6d5955044257b8ce5a1a.ctex::
+medievalTile_49.png::CompressedTexture2D::10898846499073345::1470846320::1769481359::1::::<><><>0<>0<>6dc9bcbf342ac963c5dd5973eb8e213c<>res://.godot/imported/medievalTile_49.png-c1f48df0b4262104a70959a1f97c796d.ctex::
+medievalTile_50.png::CompressedTexture2D::3713861608374083037::1470846320::1769481359::1::::<><><>0<>0<>19f2182c6b1fc87da91f4f9791ef5de0<>res://.godot/imported/medievalTile_50.png-1cde468cddec58bd7f4ca87781b0f5f4.ctex::
+medievalTile_51.png::CompressedTexture2D::4049419040985701370::1470846320::1769481359::1::::<><><>0<>0<>d119cdb71820e93164508aaf8ebdf277<>res://.godot/imported/medievalTile_51.png-1db7323448f53cd11588a45ed231f067.ctex::
+medievalTile_52.png::CompressedTexture2D::8496894018387143148::1470846320::1769481359::1::::<><><>0<>0<>abf50fc18eea6b04466ec49ca77c71d4<>res://.godot/imported/medievalTile_52.png-191ca9b440ea6905ec0148c466ab3aa2.ctex::
+medievalTile_53.png::CompressedTexture2D::7597101506731075169::1470846320::1769481359::1::::<><><>0<>0<>1372e78a7fde66773d8b96b630efd55f<>res://.godot/imported/medievalTile_53.png-55de468108b374bdc9bdc574610542e9.ctex::
+medievalTile_54.png::CompressedTexture2D::2273228436668903413::1470846320::1769481359::1::::<><><>0<>0<>e664505ce518d8a1c819ee519b8bfb38<>res://.godot/imported/medievalTile_54.png-1c96dc6d67f9aa51ea09cb737fd5e818.ctex::
+medievalTile_55.png::CompressedTexture2D::4723552322644832944::1470846320::1769481358::1::::<><><>0<>0<>e78a95977a59645b88343781455d5150<>res://.godot/imported/medievalTile_55.png-d728f51d9d55ee4d4027a5e730a3b3b1.ctex::
+medievalTile_56.png::CompressedTexture2D::1064641862468892935::1470846320::1769481358::1::::<><><>0<>0<>eb9eea78fd436f977dec74c3b4aaecf9<>res://.godot/imported/medievalTile_56.png-acd44516df23adb054403c2f278f8ab5.ctex::
+medievalTile_57.png::CompressedTexture2D::4756101756807525090::1470846318::1769481358::1::::<><><>0<>0<>de00fefd40f482cb579aaa1e416d57f3<>res://.godot/imported/medievalTile_57.png-9998bf631d06aa15721b496a1508df06.ctex::
+medievalTile_58.png::CompressedTexture2D::2978528757899412088::1470846318::1769481358::1::::<><><>0<>0<>d111c7b563acda2f580acb467426e761<>res://.godot/imported/medievalTile_58.png-2ed9bf9ef9bf1c19483b80fcf6cb2975.ctex::
+::res://assets/kenney_medieval-rts/PNG/Default size/Unit/::1470846718
+medievalUnit_01.png::CompressedTexture2D::1716137112648984370::1470846320::1769481358::1::::<><><>0<>0<>c1c1c82f1ab57c7cff5ff9b08210238c<>res://.godot/imported/medievalUnit_01.png-468e1e7e429d515bf20f64cec88dd23a.ctex::
+medievalUnit_02.png::CompressedTexture2D::4712505581100622497::1470846320::1769481358::1::::<><><>0<>0<>a665796a4410946d3c97eeeddf568b9c<>res://.godot/imported/medievalUnit_02.png-6accef9b05111ba6716341f36bad9bc7.ctex::
+medievalUnit_03.png::CompressedTexture2D::6426758761492609727::1470846320::1769481358::1::::<><><>0<>0<>5283276a0b05c88fa2d30688186c8140<>res://.godot/imported/medievalUnit_03.png-ba963df6ee2140d291d72fd8a622e32b.ctex::
+medievalUnit_04.png::CompressedTexture2D::6789368642541483947::1470846320::1769481358::1::::<><><>0<>0<>dc250b2d0d2dec2f26f4ad506936175c<>res://.godot/imported/medievalUnit_04.png-babaea7253f0b64359b910764d2a6d3e.ctex::
+medievalUnit_05.png::CompressedTexture2D::820108375008760599::1470846320::1769481358::1::::<><><>0<>0<>59435a60fc46b959c487fa4af5a5ae6b<>res://.godot/imported/medievalUnit_05.png-f6910bcf1577eff5e0190c4e331704f3.ctex::
+medievalUnit_06.png::CompressedTexture2D::5572166280668851488::1470846320::1769481358::1::::<><><>0<>0<>b70f3e732a5999fed94bf0e26d0956ba<>res://.godot/imported/medievalUnit_06.png-7beb0cf86b358a719587da78b8c725d9.ctex::
+medievalUnit_07.png::CompressedTexture2D::3874068586815099508::1470846320::1769481358::1::::<><><>0<>0<>66915c0397d156d39e3e436dfb472441<>res://.godot/imported/medievalUnit_07.png-04919ee4abc4941a35cafd0047d85c90.ctex::
+medievalUnit_08.png::CompressedTexture2D::1879460742065033245::1470846320::1769481358::1::::<><><>0<>0<>8dde4a8adb80c64548e2c43e8c0cf48e<>res://.godot/imported/medievalUnit_08.png-248989099bb564d8c29e28babac2719d.ctex::
+medievalUnit_09.png::CompressedTexture2D::18970661856814371::1470846320::1769481358::1::::<><><>0<>0<>baa5b1c5363cb7b4cb81c9a9f941b7e8<>res://.godot/imported/medievalUnit_09.png-d3d9d1a81a6b5f82c86f4cce72ce338d.ctex::
+medievalUnit_10.png::CompressedTexture2D::7267308481788814704::1470846320::1769481358::1::::<><><>0<>0<>368cdf3499a788fdd6a76fd37783b50c<>res://.godot/imported/medievalUnit_10.png-efa3ca248a401167758ab96a8a4bb1e3.ctex::
+medievalUnit_11.png::CompressedTexture2D::182909076865650901::1470846320::1769481358::1::::<><><>0<>0<>d0f1198a3f3c03f411fdb2aa5187446f<>res://.godot/imported/medievalUnit_11.png-6b36d46c0aa0b84a22f7526e6231afaa.ctex::
+medievalUnit_12.png::CompressedTexture2D::3557170250689903301::1470846320::1769481358::1::::<><><>0<>0<>77689fc66e0caaf5814a014deb56412f<>res://.godot/imported/medievalUnit_12.png-85399be8aa7c734da6f8d59933c76b7b.ctex::
+medievalUnit_13.png::CompressedTexture2D::4137796407866018138::1470846320::1769481358::1::::<><><>0<>0<>4c5173c88d7847f41ca075218d4cf88b<>res://.godot/imported/medievalUnit_13.png-1ef6ef74a109c82c59e3782ae68ce201.ctex::
+medievalUnit_14.png::CompressedTexture2D::3287115598881761104::1470846320::1769481358::1::::<><><>0<>0<>ef5f173db06ef918e19044231ba3ab2a<>res://.godot/imported/medievalUnit_14.png-cf0d9da2c5bd96404401ba451db6b52c.ctex::
+medievalUnit_15.png::CompressedTexture2D::3448593018511032573::1470846320::1769481358::1::::<><><>0<>0<>f1b7cdbc19d99a0ec139bdbc8c13ab8e<>res://.godot/imported/medievalUnit_15.png-f8ee7a79eb0722cf5c20c942be6c8c24.ctex::
+medievalUnit_16.png::CompressedTexture2D::5583978321352591896::1470846320::1769481358::1::::<><><>0<>0<>917627ae9b18eef98887c4b488ed62cf<>res://.godot/imported/medievalUnit_16.png-dd0d1fc25d654e2cf682563c01609aaa.ctex::
+medievalUnit_17.png::CompressedTexture2D::4636641211997177254::1470846320::1769481358::1::::<><><>0<>0<>f573e97713ddc37172ec38559a2ff747<>res://.godot/imported/medievalUnit_17.png-ac65f70294b50abf6c9ff1065a0a5d6a.ctex::
+medievalUnit_18.png::CompressedTexture2D::543608460212706641::1470846320::1769481358::1::::<><><>0<>0<>d41bb2365ff503b37f6602ca6114b064<>res://.godot/imported/medievalUnit_18.png-1ddae76d4aefbe143c0a1407a7940448.ctex::
+medievalUnit_19.png::CompressedTexture2D::26089692626008846::1470846320::1769481358::1::::<><><>0<>0<>1cff1cc43bf10b370ffed827ad95d7e5<>res://.godot/imported/medievalUnit_19.png-60dee9723edeb4ce496daec3b7a28a65.ctex::
+medievalUnit_20.png::CompressedTexture2D::5935717961350873895::1470846320::1769481358::1::::<><><>0<>0<>f645638e9f85c48bfaf0c6a96ac8a753<>res://.godot/imported/medievalUnit_20.png-6865f28ff5c1129822e51fc0ae743b3b.ctex::
+medievalUnit_21.png::CompressedTexture2D::7651908803652767830::1470846320::1769481358::1::::<><><>0<>0<>723c3a349143b56e31a5d8723711e190<>res://.godot/imported/medievalUnit_21.png-7189dc424aa4ef1a9490984839d10096.ctex::
+medievalUnit_22.png::CompressedTexture2D::8753821642115211468::1470846320::1769481358::1::::<><><>0<>0<>9b9f268e945a54900586687bface2513<>res://.godot/imported/medievalUnit_22.png-dffbd895e529fdeef5940c95bff8725c.ctex::
+medievalUnit_23.png::CompressedTexture2D::7029303566689939547::1470846318::1769481358::1::::<><><>0<>0<>b5aeff39385f99832aa610af3924c7b9<>res://.godot/imported/medievalUnit_23.png-aec880073c8b6758fca0b68b62fa30c5.ctex::
+medievalUnit_24.png::CompressedTexture2D::7413003593379949989::1470846318::1769481358::1::::<><><>0<>0<>5f1a4b584e6cc7bc4fe035a1fcfb60fb<>res://.godot/imported/medievalUnit_24.png-b542d2b510725fa8b441adb1163b9f7b.ctex::
+::res://assets/kenney_medieval-rts/PNG/Retina/::1470846610
+::res://assets/kenney_medieval-rts/PNG/Retina/Environment/::1470846804
+medievalEnvironment_01.png::CompressedTexture2D::1370652606138893413::1470846422::1769481358::1::::<><><>0<>0<>dd1e566ac0e2ee5adec026f0b27a2181<>res://.godot/imported/medievalEnvironment_01.png-fbc1f42816acbc771d9e1968be24c676.ctex::
+medievalEnvironment_02.png::CompressedTexture2D::6390154231768423279::1470846422::1769481358::1::::<><><>0<>0<>bf20290f2d664622eafcabc15ce64236<>res://.godot/imported/medievalEnvironment_02.png-ce8995faf3e8763ac178bec30e319a3a.ctex::
+medievalEnvironment_03.png::CompressedTexture2D::8319429483827727527::1470846422::1769481359::1::::<><><>0<>0<>82f74c9bcb5b35967f310b0620d12846<>res://.godot/imported/medievalEnvironment_03.png-fac52fc4c09110b14e7305884aac6eb4.ctex::
+medievalEnvironment_04.png::CompressedTexture2D::6621535852534787841::1470846422::1769481359::1::::<><><>0<>0<>c8b9effa907a45d91492811e4b932216<>res://.godot/imported/medievalEnvironment_04.png-f1a871d4bbb1fe81c87082f7bb4b7f06.ctex::
+medievalEnvironment_05.png::CompressedTexture2D::8592230777584272877::1470846422::1769481357::1::::<><><>0<>0<>52830d9c9a3a6af4433dc778bf84ef29<>res://.godot/imported/medievalEnvironment_05.png-7c60fee3ff4f8ff242fd496e763908df.ctex::
+medievalEnvironment_06.png::CompressedTexture2D::5312842259940377417::1470846422::1769481357::1::::<><><>0<>0<>fad35113e457131d50f7394090fb8216<>res://.godot/imported/medievalEnvironment_06.png-21a1f3765416a8ac2a4ea00b05b5b379.ctex::
+medievalEnvironment_07.png::CompressedTexture2D::4504457465737763566::1470846422::1769481357::1::::<><><>0<>0<>132817a69a48321b352aefd99416b128<>res://.godot/imported/medievalEnvironment_07.png-db700f07f5cb0defb234da62560d1a79.ctex::
+medievalEnvironment_08.png::CompressedTexture2D::1233242927023005613::1470846422::1769481357::1::::<><><>0<>0<>8c7b617b7f7e008d6e5aa6d5fc2faa81<>res://.godot/imported/medievalEnvironment_08.png-08f016da96557723144c6fe0f1ab8235.ctex::
+medievalEnvironment_09.png::CompressedTexture2D::3198715100556399861::1470846422::1769481357::1::::<><><>0<>0<>3ffb9cc47ff54d3a8fc6478c9467c546<>res://.godot/imported/medievalEnvironment_09.png-78055c8abcb7540913af4a89895cc6fe.ctex::
+medievalEnvironment_10.png::CompressedTexture2D::3861047319144738767::1470846422::1769481357::1::::<><><>0<>0<>2eb47e3743c518ecf6399c203f5c2639<>res://.godot/imported/medievalEnvironment_10.png-bcc7a15314d4c17d31ac4eed6560225c.ctex::
+medievalEnvironment_11.png::CompressedTexture2D::6252139757638286615::1470846422::1769481357::1::::<><><>0<>0<>b24563aaa47fd885b41252e65795ecdc<>res://.godot/imported/medievalEnvironment_11.png-6f851e7767a78fac740a95967e9dd892.ctex::
+medievalEnvironment_12.png::CompressedTexture2D::3649225964256803437::1470846422::1769481357::1::::<><><>0<>0<>804150e011d1fc1dda73d90865e1774e<>res://.godot/imported/medievalEnvironment_12.png-d341d23cbeceab82ba10e2e180bc2f87.ctex::
+medievalEnvironment_13.png::CompressedTexture2D::2673308472075762904::1470846422::1769481357::1::::<><><>0<>0<>44745e5ecef55d833b8c8bfdb882f196<>res://.godot/imported/medievalEnvironment_13.png-c55ea229cfd50316eeb933c80c67e16d.ctex::
+medievalEnvironment_14.png::CompressedTexture2D::7651523049332316823::1470846422::1769481357::1::::<><><>0<>0<>4db57182bef57f292caab8838c212bd6<>res://.godot/imported/medievalEnvironment_14.png-fe5d79916ca9094708d6f282531ace13.ctex::
+medievalEnvironment_15.png::CompressedTexture2D::7033471309821035875::1470846422::1769481357::1::::<><><>0<>0<>1dd81e92a0436f5f9dc80afe388c0ce1<>res://.godot/imported/medievalEnvironment_15.png-db14a7ff64e5a9964b23185c2a3e51e7.ctex::
+medievalEnvironment_16.png::CompressedTexture2D::3104928120425672079::1470846422::1769481357::1::::<><><>0<>0<>15be1518e75402309d3b2a77c19f2246<>res://.godot/imported/medievalEnvironment_16.png-102b979cd6d2854d8de9eb359800ba1c.ctex::
+medievalEnvironment_17.png::CompressedTexture2D::8530891096214161667::1470846424::1769481357::1::::<><><>0<>0<>44c37d346273c0b019d69643ba4b0111<>res://.godot/imported/medievalEnvironment_17.png-ad46cb8c56918be3a877243d3eae46ae.ctex::
+medievalEnvironment_18.png::CompressedTexture2D::1825545266221765222::1470846424::1769481357::1::::<><><>0<>0<>1ee79d5bc20644bc6fa6694a1ab6c0d5<>res://.godot/imported/medievalEnvironment_18.png-0e312217d0da93b86919e70a33ee3ebc.ctex::
+medievalEnvironment_19.png::CompressedTexture2D::9031418021784269878::1470846424::1769481357::1::::<><><>0<>0<>b7c3e9d39f9d29aec5479c201e97b75a<>res://.godot/imported/medievalEnvironment_19.png-7a6e5b2e02283977223b385b8a8ae474.ctex::
+medievalEnvironment_20.png::CompressedTexture2D::5060348291258319490::1470846424::1769481357::1::::<><><>0<>0<>92bd37b67f5de5735c5fd2f6644540fc<>res://.godot/imported/medievalEnvironment_20.png-09b6ec7aeb593f4c5f7d722d72da8145.ctex::
+medievalEnvironment_21.png::CompressedTexture2D::5660724329263919886::1470846422::1769481357::1::::<><><>0<>0<>795b7835c169fa859b0d70210f3edaaf<>res://.godot/imported/medievalEnvironment_21.png-887afd054317ccb2066bcaa2a7ba140a.ctex::
+::res://assets/kenney_medieval-rts/PNG/Retina/Structure/::1470846660
+medievalStructure_01.png::CompressedTexture2D::5428692643943312920::1470846422::1769481357::1::::<><><>0<>0<>2a3466894c0a81278825d84c8e02e1b3<>res://.godot/imported/medievalStructure_01.png-a0ee66c3810db9b9c58a68feb8aab94c.ctex::
+medievalStructure_02.png::CompressedTexture2D::2994245319802320508::1470846422::1769481357::1::::<><><>0<>0<>5f22dea67c9ca149e5357e3f7415e06d<>res://.godot/imported/medievalStructure_02.png-695f25559272bc529032980e9fbeed16.ctex::
+medievalStructure_03.png::CompressedTexture2D::2311334503276527237::1470846422::1769481357::1::::<><><>0<>0<>79501c95bf23ee9593c4c32f05118936<>res://.godot/imported/medievalStructure_03.png-78c02e4eb90fbf23c3b516e0d0dd1ab5.ctex::
+medievalStructure_04.png::CompressedTexture2D::1556264677749762845::1470846422::1769481357::1::::<><><>0<>0<>062aa96787e32879afca2ebe5bbd84b1<>res://.godot/imported/medievalStructure_04.png-3fd645145e68963be89a513c57a056ae.ctex::
+medievalStructure_05.png::CompressedTexture2D::6698246206882315885::1470846422::1769481357::1::::<><><>0<>0<>44014be0f941becf1d60f754e7f8c3aa<>res://.godot/imported/medievalStructure_05.png-5434ddda07a8e88781a077102b4e5f21.ctex::
+medievalStructure_06.png::CompressedTexture2D::450419773018412040::1470846422::1769481357::1::::<><><>0<>0<>95248e5b0677220ad3e098656327bc1e<>res://.godot/imported/medievalStructure_06.png-e01d53bae02d34ed530c9f6fef3740c4.ctex::
+medievalStructure_07.png::CompressedTexture2D::6200793676439255931::1470846422::1769481357::1::::<><><>0<>0<>4f5b7cec114dc5e7122fc16e8f4bc9a3<>res://.godot/imported/medievalStructure_07.png-860cc9caac13bd97d39bb2223cd7595d.ctex::
+medievalStructure_08.png::CompressedTexture2D::699365897013326204::1470846422::1769481357::1::::<><><>0<>0<>bfcacd2ed6d8eed905c26d1457f3663f<>res://.godot/imported/medievalStructure_08.png-87d91e4ae5e8eee0f56cb920087434b5.ctex::
+medievalStructure_09.png::CompressedTexture2D::944498592788907174::1470846422::1769481357::1::::<><><>0<>0<>2b06ade425198911c23b3ec22255eda2<>res://.godot/imported/medievalStructure_09.png-73e7a1f468790968497d95c06a16ea7b.ctex::
+medievalStructure_10.png::CompressedTexture2D::4730775662716550497::1470846422::1769481357::1::::<><><>0<>0<>e36fd025e92bfef447695e1e0b4cf479<>res://.godot/imported/medievalStructure_10.png-8d725251e9fd782a18edd5e8106ce24e.ctex::
+medievalStructure_11.png::CompressedTexture2D::8837023216989068064::1470846422::1769481357::1::::<><><>0<>0<>0c4498fec16eec4c64fabaabfba9b39a<>res://.godot/imported/medievalStructure_11.png-6d43e194dbcf3779340d110cb085451c.ctex::
+medievalStructure_12.png::CompressedTexture2D::8132163426942806016::1470846422::1769481357::1::::<><><>0<>0<>b3b18744ee15317c128552d699ab8c33<>res://.godot/imported/medievalStructure_12.png-ba2fe08272abfcf66500c6847515d472.ctex::
+medievalStructure_13.png::CompressedTexture2D::1667454318761310945::1470846422::1769481357::1::::<><><>0<>0<>3a6e881cc86676370a05006a4cb43c02<>res://.godot/imported/medievalStructure_13.png-ac30a867273f22bf18ac9b4521a4a4c1.ctex::
+medievalStructure_14.png::CompressedTexture2D::2023888524451269474::1470846422::1769481357::1::::<><><>0<>0<>9e6579d8e71330595e8aeea81b8b6eee<>res://.godot/imported/medievalStructure_14.png-24e8a8c8c090e922d359ad7805aa6758.ctex::
+medievalStructure_15.png::CompressedTexture2D::3876665642676546614::1470846424::1769481357::1::::<><><>0<>0<>e47b6ff2ab29eac2af7ca4347ece2f80<>res://.godot/imported/medievalStructure_15.png-84120dec66d3cd0af4430201298d9aaf.ctex::
+medievalStructure_16.png::CompressedTexture2D::8205052354248492184::1470846424::1769481357::1::::<><><>0<>0<>c195d4d66abda2510fcbd1e2454b1227<>res://.godot/imported/medievalStructure_16.png-7c11adf438c3e010cf4511a6d2541e74.ctex::
+medievalStructure_17.png::CompressedTexture2D::3908935105410038822::1470846424::1769481357::1::::<><><>0<>0<>36078374616c1e12ffd2e52f265d5f98<>res://.godot/imported/medievalStructure_17.png-0366120fd5a3acf4c4f9000209672867.ctex::
+medievalStructure_18.png::CompressedTexture2D::939724953019208321::1470846424::1769481357::1::::<><><>0<>0<>f19fbcbee1d1e41dfbefece3f71c470f<>res://.godot/imported/medievalStructure_18.png-7f80ee15ab15b06633225f7f3eff964f.ctex::
+medievalStructure_19.png::CompressedTexture2D::5324466618047959654::1470846424::1769481357::1::::<><><>0<>0<>5a5443c387c418e557d52b0621f46260<>res://.godot/imported/medievalStructure_19.png-3a2ace81feda9b4680906109d51359d9.ctex::
+medievalStructure_20.png::CompressedTexture2D::7390942580074946035::1470846424::1769481357::1::::<><><>0<>0<>214adaca53bfd9fd3ded311b5dfcc7fd<>res://.godot/imported/medievalStructure_20.png-0e894d71bf3f2751541980c308cbc869.ctex::
+medievalStructure_21.png::CompressedTexture2D::4808550074102960793::1470846424::1769481357::1::::<><><>0<>0<>dcf919c569366063cb12370d13b4fbd2<>res://.godot/imported/medievalStructure_21.png-2f35c0c14a5cc0671a6218a01ebbed9c.ctex::
+medievalStructure_22.png::CompressedTexture2D::389999103190033757::1470846424::1769481357::1::::<><><>0<>0<>a2fce89cc569e7841fcf314fdfffc2b3<>res://.godot/imported/medievalStructure_22.png-4ab7c8481c3c326c1a1e12497313222c.ctex::
+medievalStructure_23.png::CompressedTexture2D::7030437837063620263::1470846422::1769481357::1::::<><><>0<>0<>cb4f6e4828453ff50b2322a54737782f<>res://.godot/imported/medievalStructure_23.png-87ab94a277316ba73c8b5fc03a9c7fe4.ctex::
+::res://assets/kenney_medieval-rts/PNG/Retina/Tile/::1470846650
+medievalTile_01.png::CompressedTexture2D::5421515636612503109::1470846422::1769481357::1::::<><><>0<>0<>aaf8f6a33a152dc88c647a38b55058e0<>res://.godot/imported/medievalTile_01.png-3f5226cc1d2350784b0639d7d337f90b.ctex::
+medievalTile_02.png::CompressedTexture2D::6164495518948120414::1470846422::1769481357::1::::<><><>0<>0<>917518f11e56a7de5efafe567cbef44d<>res://.godot/imported/medievalTile_02.png-5162c40a514ede47c46d51874b24c91e.ctex::
+medievalTile_03.png::CompressedTexture2D::823819986654457893::1470846422::1769481357::1::::<><><>0<>0<>68367e47545e6abe9e4a4236ad06bff5<>res://.godot/imported/medievalTile_03.png-13c1231440eb463776bc0c7c27b32ad6.ctex::
+medievalTile_04.png::CompressedTexture2D::267317919710306886::1470846422::1769481357::1::::<><><>0<>0<>1e1a7aae11de0b32ace8adabfc60b18d<>res://.godot/imported/medievalTile_04.png-c9b9cc1b2fe7861757487f6d2731c8b6.ctex::
+medievalTile_05.png::CompressedTexture2D::1270019230563630816::1470846422::1769481357::1::::<><><>0<>0<>3e907f4b619bbf69b689225790acd7fe<>res://.godot/imported/medievalTile_05.png-fd086a8497d2f3a8fc260611b9800607.ctex::
+medievalTile_06.png::CompressedTexture2D::8992540135843012636::1470846422::1769481357::1::::<><><>0<>0<>8132da7b49e8c66671b31be69fc1a3b5<>res://.godot/imported/medievalTile_06.png-4e148726a71135f24020676d55c12f66.ctex::
+medievalTile_07.png::CompressedTexture2D::1067189334045270736::1470846422::1769481357::1::::<><><>0<>0<>aca22684d6983ed37db48f7ca304ef9a<>res://.godot/imported/medievalTile_07.png-1b2325f50f3042f64a1ce264eaf84312.ctex::
+medievalTile_08.png::CompressedTexture2D::7899454527406391639::1470846422::1769481357::1::::<><><>0<>0<>8bd1084ab3e0603216ccf50b0f0c1bdc<>res://.godot/imported/medievalTile_08.png-7d8f2315b2dc4bae5bc1b927923a3738.ctex::
+medievalTile_09.png::CompressedTexture2D::4773189225401540678::1470846422::1769481357::1::::<><><>0<>0<>b086c4e3e6563aa1e91b5533f2e40fb1<>res://.godot/imported/medievalTile_09.png-1360a0afe0dadb3f8aa0efe488eb044e.ctex::
+medievalTile_10.png::CompressedTexture2D::4344605584410114763::1470846422::1769481357::1::::<><><>0<>0<>d829ee47c87653757a83a5f7e4474b0f<>res://.godot/imported/medievalTile_10.png-7872b629d451833a8f25e4ff7dc269d5.ctex::
+medievalTile_11.png::CompressedTexture2D::2677123058029253344::1470846422::1769481357::1::::<><><>0<>0<>8df9b0cb3f67c281a742ef37a142f1ac<>res://.godot/imported/medievalTile_11.png-d290431b22595ee583732dbcac6c903b.ctex::
+medievalTile_12.png::CompressedTexture2D::8660337056312658673::1470846422::1769481357::1::::<><><>0<>0<>ad629bb0095d0b4dd0300b61fa6e3370<>res://.godot/imported/medievalTile_12.png-81bbc21f78742a8faa1952c22f9ec3d0.ctex::
+medievalTile_13.png::CompressedTexture2D::8068680970918497836::1470846422::1769481357::1::::<><><>0<>0<>53b3e294ad623d2d08a8c37db10904f0<>res://.godot/imported/medievalTile_13.png-70e0b25a90ae2a3388f8ceaeb3aff617.ctex::
+medievalTile_14.png::CompressedTexture2D::7058022824274085359::1470846422::1769481357::1::::<><><>0<>0<>3b48c2c765a6e26b5ff5ff619275e02e<>res://.godot/imported/medievalTile_14.png-4d8e81d7f1d1aaedc307d9890f48d74e.ctex::
+medievalTile_15.png::CompressedTexture2D::7265240426374048276::1470846422::1769481357::1::::<><><>0<>0<>4a0a840f3f07d20fbbd1c4ca506e602b<>res://.godot/imported/medievalTile_15.png-004dcaf7dc39e105441f58cf6dcfff5e.ctex::
+medievalTile_16.png::CompressedTexture2D::301096685725458469::1470846422::1769481357::1::::<><><>0<>0<>3d1909e276e267a6d2689a6946d85028<>res://.godot/imported/medievalTile_16.png-eb6af706ed245e9c6c5a3c21325d1f96.ctex::
+medievalTile_17.png::CompressedTexture2D::1317705161021024005::1470846422::1769481357::1::::<><><>0<>0<>6c89706943b24e4bbf827f1aa9f833f1<>res://.godot/imported/medievalTile_17.png-0adbb719f6456ef67504aef8605d9d23.ctex::
+medievalTile_18.png::CompressedTexture2D::980159413388077297::1470846422::1769481357::1::::<><><>0<>0<>ae5417afc0e777ad5c3829a7f46030d0<>res://.godot/imported/medievalTile_18.png-e5fb935522fcb1484c98b37666417faf.ctex::
+medievalTile_19.png::CompressedTexture2D::4381845784410000493::1470846422::1769481357::1::::<><><>0<>0<>6e3ea99555146909965a3d0decf8e3b8<>res://.godot/imported/medievalTile_19.png-97db58760675e51311f182d64f0fb80a.ctex::
+medievalTile_20.png::CompressedTexture2D::8948632204471348127::1470846422::1769481357::1::::<><><>0<>0<>b68e1c38d7078ab64053b618878287d1<>res://.godot/imported/medievalTile_20.png-6a7df20ee77a9ece1e3dc81896997753.ctex::
+medievalTile_21.png::CompressedTexture2D::5451544417207723238::1470846422::1769481357::1::::<><><>0<>0<>a62ba1fb634bb163ff0f683f00a2d2e4<>res://.godot/imported/medievalTile_21.png-f2e3804ac7e37b714a9793ab67be2148.ctex::
+medievalTile_22.png::CompressedTexture2D::1337924169619018257::1470846422::1769481357::1::::<><><>0<>0<>9d7892982d7f5e4d642137b1b52079e6<>res://.godot/imported/medievalTile_22.png-3d283222fc4d86391a2cb656fa1ec215.ctex::
+medievalTile_23.png::CompressedTexture2D::6243439786213205563::1470846422::1769481357::1::::<><><>0<>0<>6b95f155ce340914674bf8f340f5fb3b<>res://.godot/imported/medievalTile_23.png-84a51f4fb15105dd08e2b8bb1a5c62fc.ctex::
+medievalTile_24.png::CompressedTexture2D::4436301006896495269::1470846422::1769481357::1::::<><><>0<>0<>920ff72e96a88dc3a64f3f00a659b930<>res://.godot/imported/medievalTile_24.png-93a7ce1ed608ea71d64fc5ff1208e1ae.ctex::
+medievalTile_25.png::CompressedTexture2D::7002095538466294619::1470846422::1769481357::1::::<><><>0<>0<>2d6126a3b84e9a9af07ea755f4a9f9d3<>res://.godot/imported/medievalTile_25.png-9fd355be318f06ee99606ad5bc31a793.ctex::
+medievalTile_26.png::CompressedTexture2D::2236569574786696284::1470846422::1769481358::1::::<><><>0<>0<>b44ab9d24e8f13c8f997ff38fd5d1f31<>res://.godot/imported/medievalTile_26.png-1cb4fa0c83509db89636ed00feb2122b.ctex::
+medievalTile_27.png::CompressedTexture2D::4802072220323844249::1470846422::1769481358::1::::<><><>0<>0<>f096bbddfae9ae668535ee60fcf215de<>res://.godot/imported/medievalTile_27.png-8804739587effbb93cd2b647406db14d.ctex::
+medievalTile_28.png::CompressedTexture2D::3913069932477712429::1470846422::1769481358::1::::<><><>0<>0<>adaa01df29a7c727800c3ca3d827637e<>res://.godot/imported/medievalTile_28.png-b4f51769bb6e18ddab1e89b027637aec.ctex::
+medievalTile_29.png::CompressedTexture2D::6061841879392104742::1470846422::1769481358::1::::<><><>0<>0<>8cb93277a915e63e81e22fad8048b969<>res://.godot/imported/medievalTile_29.png-6ce20f3b73e1cf5933791a813aee6614.ctex::
+medievalTile_30.png::CompressedTexture2D::3253809240149871713::1470846422::1769481358::1::::<><><>0<>0<>58aefd59a07780107143b0be2f1c7011<>res://.godot/imported/medievalTile_30.png-74ffe3884b0aad086ff489818f8e4768.ctex::
+medievalTile_31.png::CompressedTexture2D::4165798581756978790::1470846422::1769481358::1::::<><><>0<>0<>be98572346345e0e54d8f7401c760384<>res://.godot/imported/medievalTile_31.png-eaf9b88e05a856b367f1be032bd25be2.ctex::
+medievalTile_32.png::CompressedTexture2D::1621413671114359435::1470846422::1769481358::1::::<><><>0<>0<>306bbf6b2fdbe6efd9da95f2c71bfe3a<>res://.godot/imported/medievalTile_32.png-76959ec9868bd05f8eb3222ec46e6f2c.ctex::
+medievalTile_33.png::CompressedTexture2D::4297141777560949151::1470846422::1769481358::1::::<><><>0<>0<>9140b13df708ecb59fb98c56c236a310<>res://.godot/imported/medievalTile_33.png-7b2fe19f54f8862cbd6fd06435f73426.ctex::
+medievalTile_34.png::CompressedTexture2D::6557039368024380135::1470846422::1769481358::1::::<><><>0<>0<>dc5526afd017dab0d2017fe66bc5b76c<>res://.godot/imported/medievalTile_34.png-3a53e42d2be165a1a747147fe3dade11.ctex::
+medievalTile_35.png::CompressedTexture2D::5083030785789112723::1470846422::1769481358::1::::<><><>0<>0<>0e49c638b1fec409d340aee39b8cc779<>res://.godot/imported/medievalTile_35.png-345ccd14ba135b072796c7810adb3912.ctex::
+medievalTile_36.png::CompressedTexture2D::1229887995857824388::1470846422::1769481358::1::::<><><>0<>0<>a962ae6fd8fd163ec0520b0211df5b6d<>res://.godot/imported/medievalTile_36.png-aec790eb0316192069f08872a47eea58.ctex::
+medievalTile_37.png::CompressedTexture2D::2434267330562804167::1470846422::1769481358::1::::<><><>0<>0<>604d79b9ba5fefa4203518f07947d304<>res://.godot/imported/medievalTile_37.png-1d99e9d0215f45cdaec1a5556ff41123.ctex::
+medievalTile_38.png::CompressedTexture2D::1136585191982363994::1470846422::1769481358::1::::<><><>0<>0<>3ed4e0f8ecdfd4135b1f90541a7f35f2<>res://.godot/imported/medievalTile_38.png-4c06e159358a411cb34b015105d21c4b.ctex::
+medievalTile_39.png::CompressedTexture2D::940625250129530112::1470846422::1769481358::1::::<><><>0<>0<>d3f8af525547d71779c36f95d5f5b967<>res://.godot/imported/medievalTile_39.png-6a0973c4d249f8e2c506e4185719a179.ctex::
+medievalTile_40.png::CompressedTexture2D::8438505226250268313::1470846422::1769481358::1::::<><><>0<>0<>a17c09534b2a6d434bb294fe2edbd606<>res://.godot/imported/medievalTile_40.png-3f97db0f70b75c9abd342e521f9863ca.ctex::
+medievalTile_41.png::CompressedTexture2D::652708800483980519::1470846422::1769481358::1::::<><><>0<>0<>9060d90b731bf41521ae045ca27a2c32<>res://.godot/imported/medievalTile_41.png-540385e30f80a60a53314bb3b93fae58.ctex::
+medievalTile_42.png::CompressedTexture2D::6080586826628362131::1470846422::1769481358::1::::<><><>0<>0<>ed1649aa8d1834ce016e9f2298fb5b0b<>res://.godot/imported/medievalTile_42.png-783d76878d72191c3f547e4aa4e16366.ctex::
+medievalTile_43.png::CompressedTexture2D::3762908667087635433::1470846422::1769481358::1::::<><><>0<>0<>5c80fa5775df1d990708877d4bfd07e0<>res://.godot/imported/medievalTile_43.png-1ba2a6cec52209f94a9a8f41e646afd4.ctex::
+medievalTile_44.png::CompressedTexture2D::3911565982773768883::1470846422::1769481358::1::::<><><>0<>0<>a4a4edfe089d604777c7264e58f75c81<>res://.godot/imported/medievalTile_44.png-322e253f29f615af0b4ed811bf2f21bb.ctex::
+medievalTile_45.png::CompressedTexture2D::7013388475080368662::1470846422::1769481358::1::::<><><>0<>0<>e56f7cf4738d60a3ac6fc0727c07d47b<>res://.godot/imported/medievalTile_45.png-cf9b5ef81342120016ab09863938d8e6.ctex::
+medievalTile_46.png::CompressedTexture2D::8374769625894260936::1470846422::1769481358::1::::<><><>0<>0<>c37302f2e8bf8cf58e20bad3dbdfe97c<>res://.godot/imported/medievalTile_46.png-c17d905093469d48d6ec434e6e1f7d96.ctex::
+medievalTile_47.png::CompressedTexture2D::7023340843586674823::1470846422::1769481358::1::::<><><>0<>0<>1a0988bb39384396ab6988c2b42ff36a<>res://.godot/imported/medievalTile_47.png-3f2cc90f3c35ede21acd86b4978e2d0b.ctex::
+medievalTile_48.png::CompressedTexture2D::397834193984254903::1470846422::1769481358::1::::<><><>0<>0<>6ca3859d489cb22e8a1530c75906d2bc<>res://.godot/imported/medievalTile_48.png-bb4ae9b3a7415ea559d7fa50525de60d.ctex::
+medievalTile_49.png::CompressedTexture2D::4623758811835090337::1470846422::1769481358::1::::<><><>0<>0<>5d665904b311939f45da13a2447f0c8c<>res://.godot/imported/medievalTile_49.png-17444319637f72d83e98a8da10d32e7a.ctex::
+medievalTile_50.png::CompressedTexture2D::8870289295159362402::1470846422::1769481358::1::::<><><>0<>0<>d17157eaeedee6eac3257098004c531b<>res://.godot/imported/medievalTile_50.png-bea25b7db81f644d9d316559c4d0a2bc.ctex::
+medievalTile_51.png::CompressedTexture2D::1552542697935261771::1470846422::1769481358::1::::<><><>0<>0<>8e8b98ae13a5ce9874d481dc814be5ad<>res://.godot/imported/medievalTile_51.png-52cae2294625dab0158e1ea4cada3895.ctex::
+medievalTile_52.png::CompressedTexture2D::6185519811075506096::1470846422::1769481358::1::::<><><>0<>0<>6127c67051ad0d2a86f2b055a5dbeb73<>res://.godot/imported/medievalTile_52.png-f637632698a22ffa99c23c755350f77c.ctex::
+medievalTile_53.png::CompressedTexture2D::6665095628305611035::1470846424::1769481358::1::::<><><>0<>0<>2286f2d9f41d22c8895d30191969688d<>res://.godot/imported/medievalTile_53.png-9dfa1be26bc2f99f7dff848177b148ab.ctex::
+medievalTile_54.png::CompressedTexture2D::6748952372854419653::1470846424::1769481358::1::::<><><>0<>0<>d536a255d6285398d9240f5c58260cef<>res://.godot/imported/medievalTile_54.png-249addfbaa129a6e3ec90be0fdcb410e.ctex::
+medievalTile_55.png::CompressedTexture2D::5651030933359140732::1470846424::1769481358::1::::<><><>0<>0<>c38450cde53310fe0cc7f85311b86f59<>res://.godot/imported/medievalTile_55.png-e4d217336d7d7523b074b3d1258ee670.ctex::
+medievalTile_56.png::CompressedTexture2D::4705907246990012110::1470846424::1769481358::1::::<><><>0<>0<>7057d45eb1e1921633dc79717c5767ca<>res://.godot/imported/medievalTile_56.png-b28bc6d2b57c907d5f10ae5fe90bb877.ctex::
+medievalTile_57.png::CompressedTexture2D::8519224120792188814::1470846422::1769481358::1::::<><><>0<>0<>8cc0efda63e03653bfd38c3bfbcf923c<>res://.godot/imported/medievalTile_57.png-275eb88469efec358ab25aa5bd56deb8.ctex::
+medievalTile_58.png::CompressedTexture2D::2098194088015090514::1470846422::1769481358::1::::<><><>0<>0<>3b414d08b524e8fb09fc7fbe3a874fba<>res://.godot/imported/medievalTile_58.png-a8c5dba226ad227b60f717743af8694b.ctex::
+::res://assets/kenney_medieval-rts/PNG/Retina/Unit/::1470846670
+medievalUnit_01.png::CompressedTexture2D::7238098217455863881::1470846422::1769481357::1::::<><><>0<>0<>eea57e18079f426209733a7a92f60c83<>res://.godot/imported/medievalUnit_01.png-3f14fe60cbac2ef25103a6dc1a8e264b.ctex::
+medievalUnit_02.png::CompressedTexture2D::1219446484569191597::1470846422::1769481357::1::::<><><>0<>0<>bf661b7b11ad0843ad25e7857a9560f8<>res://.godot/imported/medievalUnit_02.png-22b5a4bf083662687dd1fa684b2da336.ctex::
+medievalUnit_03.png::CompressedTexture2D::6444959116731192428::1470846422::1769481357::1::::<><><>0<>0<>070530276a706567709e6a9688333544<>res://.godot/imported/medievalUnit_03.png-7d592eff0caa2c37b0da51496022656c.ctex::
+medievalUnit_04.png::CompressedTexture2D::8247857075898663216::1470846422::1769481357::1::::<><><>0<>0<>7ca4d8fc94fa0ee9e11aeaba124efb51<>res://.godot/imported/medievalUnit_04.png-f65b21cb9e1c8029cec048b65cd9ad84.ctex::
+medievalUnit_05.png::CompressedTexture2D::1659888460163052831::1470846422::1769481357::1::::<><><>0<>0<>4ab07b3ca61fedf8a51ae82ba563386b<>res://.godot/imported/medievalUnit_05.png-a01e1f04677d200894ee35afd2425e71.ctex::
+medievalUnit_06.png::CompressedTexture2D::2839498578363870525::1470846422::1769481357::1::::<><><>0<>0<>78c23d2c0357d834477e1062f66a48d6<>res://.godot/imported/medievalUnit_06.png-7c47d2bb98e33b5a8bb016981c5e568e.ctex::
+medievalUnit_07.png::CompressedTexture2D::5949736479544407827::1470846422::1769481357::1::::<><><>0<>0<>481fd39d5f49dd803983deb85ad6e7c8<>res://.godot/imported/medievalUnit_07.png-d1909d9bd2abcaf8ce442ffe1fe102f3.ctex::
+medievalUnit_08.png::CompressedTexture2D::9177252430367127130::1470846422::1769481357::1::::<><><>0<>0<>896d5c15ac43f9c9aa16c60dccb204d9<>res://.godot/imported/medievalUnit_08.png-347394eab825cc567f11615f8914a737.ctex::
+medievalUnit_09.png::CompressedTexture2D::2516195539898476839::1470846422::1769481357::1::::<><><>0<>0<>21d72a0a9409dcac416a43a826981690<>res://.godot/imported/medievalUnit_09.png-006e3fce36b34eeb723714dfeb2a8ad4.ctex::
+medievalUnit_10.png::CompressedTexture2D::2109918314680184909::1470846422::1769481357::1::::<><><>0<>0<>82af6da54f5169bd2869519e94191635<>res://.godot/imported/medievalUnit_10.png-ff9215024e187da21ecc98ee73939848.ctex::
+medievalUnit_11.png::CompressedTexture2D::3975214070437467403::1470846422::1769481357::1::::<><><>0<>0<>edc96a80defb8ae779457ded95517894<>res://.godot/imported/medievalUnit_11.png-d29fa66919bd7d425aea6bf67dcedaa6.ctex::
+medievalUnit_12.png::CompressedTexture2D::5393907016202981193::1470846424::1769481357::1::::<><><>0<>0<>095f5b5efdbce3467c93680d26dcf0c7<>res://.godot/imported/medievalUnit_12.png-e9f1a21d90e221dd05261293d65db809.ctex::
+medievalUnit_13.png::CompressedTexture2D::2453872511559357705::1470846424::1769481357::1::::<><><>0<>0<>51e940bf76c6deb789224ffb84195d96<>res://.godot/imported/medievalUnit_13.png-31dbe2c2bb93e9943ca897117f5dfa40.ctex::
+medievalUnit_14.png::CompressedTexture2D::4616397305257946012::1470846424::1769481357::1::::<><><>0<>0<>46526dedfdcbe656fd497fb156ecb0ca<>res://.godot/imported/medievalUnit_14.png-3aa2f369bac051d1c797799722178292.ctex::
+medievalUnit_15.png::CompressedTexture2D::6181348252788852637::1470846424::1769481357::1::::<><><>0<>0<>12da43c3dc54cc7b68c1c57469173244<>res://.godot/imported/medievalUnit_15.png-ed92b0b3d344b6d81a7929152396be18.ctex::
+medievalUnit_16.png::CompressedTexture2D::8636744698748330083::1470846424::1769481357::1::::<><><>0<>0<>8af26f0bd915931cebb2b82461e05fbd<>res://.godot/imported/medievalUnit_16.png-6411742ea922309e4cb210a6510db4d5.ctex::
+medievalUnit_17.png::CompressedTexture2D::5007388007019258408::1470846424::1769481357::1::::<><><>0<>0<>8a0f0824587ca63df9d8e373da027c88<>res://.godot/imported/medievalUnit_17.png-2b96046cad45698849a2ceeb9c6f53ef.ctex::
+medievalUnit_18.png::CompressedTexture2D::6093075076203960608::1470846424::1769481357::1::::<><><>0<>0<>86f06a762e2f232057c4687bc9fff3a6<>res://.godot/imported/medievalUnit_18.png-dc1f4fd00332f3c6ce59dd1b91468d47.ctex::
+medievalUnit_19.png::CompressedTexture2D::4434227660840981787::1470846424::1769481357::1::::<><><>0<>0<>ac9bb2a213129dc0e0be7a8f530b5903<>res://.godot/imported/medievalUnit_19.png-d08ff377b2317327a2cfa9f3b0ceee03.ctex::
+medievalUnit_20.png::CompressedTexture2D::2046721001444506643::1470846424::1769481357::1::::<><><>0<>0<>308bdcb8efa097142ef040b2f9d79819<>res://.godot/imported/medievalUnit_20.png-10fd906ac019567f5277cff9e9c9466c.ctex::
+medievalUnit_21.png::CompressedTexture2D::3294684172205162529::1470846424::1769481357::1::::<><><>0<>0<>5ce39f3e7be83e80839d940d432c20b3<>res://.godot/imported/medievalUnit_21.png-43ef5baf074cf16bb0673a77a0465378.ctex::
+medievalUnit_22.png::CompressedTexture2D::1740898495443238627::1470846424::1769481357::1::::<><><>0<>0<>73d45badb90ea3fe5e40b6f46340227a<>res://.godot/imported/medievalUnit_22.png-7acfcd74a6631018529c48c51de2cdac.ctex::
+medievalUnit_23.png::CompressedTexture2D::4832583251649426510::1470846424::1769481357::1::::<><><>0<>0<>91d40d9e409b3b4f165c7ef91299070c<>res://.godot/imported/medievalUnit_23.png-930ba728ab5645313520ea233347a592.ctex::
+medievalUnit_24.png::CompressedTexture2D::6572421389093917411::1470846422::1769481357::1::::<><><>0<>0<>9f95c3c09a2e9e00f37facd12fe1c263<>res://.godot/imported/medievalUnit_24.png-3b4174242e8e75392f8cfed461242800.ctex::
+::res://assets/kenney_medieval-rts/Spritesheet/::1470846808
+medievalRTS_spritesheet.png::CompressedTexture2D::2055519307660958790::1470846760::1769481357::1::::<><><>0<>0<>a3e15c8244fbd88ebd0e8f36d94f2551<>res://.godot/imported/medievalRTS_spritesheet.png-4f24a61268fda0b6ae94dbd85ac53673.ctex::
+medievalRTS_spritesheet.xml::TextFile::-1::1470846782::0::1::::<><><>0<>0<><>::
+medievalRTS_spritesheet@2.png::CompressedTexture2D::4633476790911995049::1470846798::1769481358::1::::<><><>0<>0<>4cd9251bc41f32c963aecc59a14d9835<>res://.godot/imported/medievalRTS_spritesheet@2.png-9f4845239f0d6b452b038c63c58c43a4.ctex::
+medievalRTS_spritesheet@2.xml::TextFile::-1::1470846814::0::1::::<><><>0<>0<><>::
+::res://assets/kenney_medieval-rts/Tilesheet/::1470845994
+medieval_tilesheet.png::CompressedTexture2D::5951984562487027082::1470845938::1769481358::1::::<><><>0<>0<>1a80025b513ad4d17cb59270f27f8b02<>res://.godot/imported/medieval_tilesheet.png-414a5cdbeaa6bd1ec9b8a93e575bdbb3.ctex::
+RTS_medieval@2.png::CompressedTexture2D::3148835780240875808::1470845980::1769481359::1::::<><><>0<>0<>95bbbdede694c2efea12c5822c94a8d3<>res://.godot/imported/RTS_medieval@2.png-dbb643fd56478020b1a9b3a51fdec127.ctex::
+Tilesheet info.txt::TextFile::-1::1470846018::0::1::::<><><>0<>0<><>::
+::res://assets/kenney_medieval-rts/Vector/::1470846866
+medievalRTS_vector.svg::CompressedTexture2D::8205586234102284054::1470846854::1769481358::1::::<><><>0<>0<>e9cc26ca26649ec78c0c1daf156fdcf4<>res://.godot/imported/medievalRTS_vector.svg-cebe63a5a0809b229e417fd6a7635c6c.ctex::
+::res://assets/Sprout Lands - Sprites - Basic pack/::1690306138
+read_me.txt::TextFile::-1::1719889270::0::1::::<><><>0<>0<><>::
+::res://assets/Sprout Lands - Sprites - Basic pack/Characters/::1769480271
+Basic Charakter Actions.png::CompressedTexture2D::82609342851361111::1647025140::1769480271::1::::<><><>0<>0<>b20b18cac59989a5fa82755f964cb63d<>res://.godot/imported/Basic Charakter Actions.png-bc52f47cac047b05a8b1fc5fc3a02e8d.ctex::
+Basic Charakter Spritesheet.png::CompressedTexture2D::4600265575173074971::1721942450::1769480271::1::::<><><>0<>0<>05a86955ce82e2e218e05d93cc83dae5<>res://.godot/imported/Basic Charakter Spritesheet.png-379a5bdbaf43fe9b4cf3b0ecbd0eff7d.ctex::
+Egg_And_Nest.png::CompressedTexture2D::5859808317789455657::1688796116::1769480271::1::::<><><>0<>0<>283168a92e3b490a8afae5ab3d0e8d28<>res://.godot/imported/Egg_And_Nest.png-60f072484ddc1cd2ded69a8f4665ade0.ctex::
+Free Chicken Sprites.png::CompressedTexture2D::3253585178378342296::1686905118::1769480271::1::::<><><>0<>0<>5e59fc5c8eb92094ab4970483e6aa44a<>res://.godot/imported/Free Chicken Sprites.png-e355cca485711419106ea6e48c23c88e.ctex::
+Free Cow Sprites.png::CompressedTexture2D::8509240538414319241::1642850010::1769480271::1::::<><><>0<>0<>009745fa0df76d998e12cc131d49baa8<>res://.godot/imported/Free Cow Sprites.png-09a44bd943da438670dabd7dec1642ac.ctex::
+Tools.png::CompressedTexture2D::3099931023093571600::1719604542::1769480271::1::::<><><>0<>0<>da4b1283051a84417380368a725eec0e<>res://.godot/imported/Tools.png-a56c5a09b064cc6597a8d5792d532b2f.ctex::
+::res://assets/Sprout Lands - Sprites - Basic pack/Objects/::1769480271
+Basic Furniture.png::CompressedTexture2D::5687750922879962022::1640176406::1769480271::1::::<><><>0<>0<>c49629aecc9be30f6e9ded42f7a5d1cc<>res://.godot/imported/Basic Furniture.png-b81cd4899ba04fa03f1c65ff0e65569c.ctex::
+Basic Grass Biom things 1.png::CompressedTexture2D::8986782654089156524::1641388764::1769480271::1::::<><><>0<>0<>3fba44c4ca7742a5430b22c5de0e8cfd<>res://.godot/imported/Basic Grass Biom things 1.png-5bc7085845e58a1f53cc342c925cd9bd.ctex::
+Basic Plants.png::CompressedTexture2D::3068887033127789971::1640174044::1769480271::1::::<><><>0<>0<>98a77f2052a9691decb1a398c84433a0<>res://.godot/imported/Basic Plants.png-69cfd70ed7a960289cdeca8fa62e1987.ctex::
+Basic tools and meterials.png::CompressedTexture2D::9214786794617437432::1647022088::1769480271::1::::<><><>0<>0<>18ffa2039ceab28b135e1739ed02ecfd<>res://.godot/imported/Basic tools and meterials.png-31e25b0b6089df8eab2491825d78d6d3.ctex::
+Basic_Furniture.png::CompressedTexture2D::4555997860948014436::1640180006::1769480271::1::::<><><>0<>0<>851c7c5ef34456d0ff7dcec9d1df288f<>res://.godot/imported/Basic_Furniture.png-30faf9f306977e738e995bf130f12d4d.ctex::
+Basic_Grass_Biom_things.png::CompressedTexture2D::4029463069305835115::1641392364::1769480271::1::::<><><>0<>0<>6ed847aa17a67eae59a98e91c44300fa<>res://.godot/imported/Basic_Grass_Biom_things.png-d9083b21c355ea3f02d9ca2e38cc2a49.ctex::
+Basic_Plants.png::CompressedTexture2D::2322346891658186664::1640177644::1769480271::1::::<><><>0<>0<>b949aa55a9fc7d2bb2b816cf1ded1091<>res://.godot/imported/Basic_Plants.png-29417a4061ae7441263ced9a0e97b850.ctex::
+Basic_tools_and_meterials.png::CompressedTexture2D::1243406553369693362::1647025688::1769480271::1::::<><><>0<>0<>bc392e4432344d7af266346b0dee68ff<>res://.godot/imported/Basic_tools_and_meterials.png-0da5a3f7caad661ac06087096bcab6ea.ctex::
+Chest.png::CompressedTexture2D::4177501829656767000::1643122286::1769480271::1::::<><><>0<>0<>1643fe973113a3c0f4887a3c5087b8d9<>res://.godot/imported/Chest.png-a1024a2bea6a130a51e4d7c3c5d60b62.ctex::
+Egg item.png::CompressedTexture2D::1255046953783801892::1686906078::1769480271::1::::<><><>0<>0<>d02557006a4c9a91db43ae89a5e7f4b8<>res://.godot/imported/Egg item.png-60ea55bdb669c0db1e4b22eaf45941a0.ctex::
+Egg_item.png::CompressedTexture2D::9050798427237359491::1686906078::1769480271::1::::<><><>0<>0<>eb17c34de107557247f0f405f80a8a00<>res://.godot/imported/Egg_item.png-d50698f8fe94dfdc02f790eb9224edfa.ctex::
+Free_Chicken_House.png::CompressedTexture2D::5364975706931500215::1688795942::1769480271::1::::<><><>0<>0<>d82b017d6d181368e5f7e23a1b569918<>res://.godot/imported/Free_Chicken_House.png-424294837e288607d9966df652cc4099.ctex::
+Paths.png::CompressedTexture2D::3979284915411812184::1642849164::1769480271::1::::<><><>0<>0<>b41d15a412ad619f39a4fa07aa7430ed<>res://.godot/imported/Paths.png-266fec6c62dbe5ab6a0ee54389a17c8a.ctex::
+Simple Milk and grass item.png::CompressedTexture2D::8511415415389413253::1642925886::1769480271::1::::<><><>0<>0<>9ff57aafd8dc5b7b4d4ae29a3e356428<>res://.godot/imported/Simple Milk and grass item.png-078dcab0fab217410562540d5612d030.ctex::
+Simple_Milk_and_grass_item.png::CompressedTexture2D::9029262820510732863::1642929486::1769480271::1::::<><><>0<>0<>4dcfe124d893f025ac3fb9764cab723c<>res://.godot/imported/Simple_Milk_and_grass_item.png-4598653581ddd6c86663ce90d5de3f7f.ctex::
+Wood Bridge.png::CompressedTexture2D::3324805973368075883::1642845630::1769480271::1::::<><><>0<>0<>b35fc32f360cff430be5d43edd0ae6d2<>res://.godot/imported/Wood Bridge.png-c16051b5f48f24f0bc4d5f96442fe723.ctex::
+Wood_Bridge.png::CompressedTexture2D::5319016388065872045::1642849230::1769480271::1::::<><><>0<>0<>084fd94f40ec6c8f70f24febaa413840<>res://.godot/imported/Wood_Bridge.png-b7857ab007cbb921fef3cc0eb51d5ba7.ctex::
+::res://assets/Sprout Lands - Sprites - Basic pack/Sprout Lands color pallet/::1769480271
+Sprout Lands defautlt palette snip.PNG::CompressedTexture2D::6084033318140102678::1689742958::1769480271::1::::<><><>0<>0<>b743cfe46cf89744a4ccd1938be9a247<>res://.godot/imported/Sprout Lands defautlt palette snip.PNG-0d8b8cf5a0f647d7c4559e91a5b82c52.ctex::
+Sprout Lands defautlt palette.png::CompressedTexture2D::2768504084496690341::1689742886::1769480271::1::::<><><>0<>0<>67368d8943c7da43bd68e209017a5460<>res://.godot/imported/Sprout Lands defautlt palette.png-56eedf6326ceac0cca306b45d8956eab.ctex::
+::res://assets/Sprout Lands - Sprites - Basic pack/Tilesets/::1769480271
+Bitmask references 1.png::CompressedTexture2D::3995442594088869676::1702916142::1769480271::1::::<><><>0<>0<>37f49e2b2d4b9955b9428e52667ae533<>res://.godot/imported/Bitmask references 1.png-888cab694554570415fa374783c5e22c.ctex::
+Bitmask references 2.png::CompressedTexture2D::7972940335301004543::1702916146::1769480271::1::::<><><>0<>0<>3f325b68ee930def83ab4e1f91297b39<>res://.godot/imported/Bitmask references 2.png-74a7a971e3c8eff179111eb086891149.ctex::
+Doors.png::CompressedTexture2D::1813660988042220852::1721587966::1769480271::1::::<><><>0<>0<>65e04605cee15c0b5772733231bf4cea<>res://.godot/imported/Doors.png-d651b559470da7073beec5a1d01b8271.ctex::
+Fences.png::CompressedTexture2D::4939317994591087989::1640178932::1769480271::1::::<><><>0<>0<>4546d936d95d9ca423ae3d4a94131621<>res://.godot/imported/Fences.png-26724eeb0492b7240119de373a63a8da.ctex::
+Grass.png::CompressedTexture2D::4483413477807440504::1702930852::1769480271::1::::<><><>0<>0<>ddc0702c0b4f9d36b32a96891df623bd<>res://.godot/imported/Grass.png-96c4d7f8ff1508bab2f00a2fd70ec9b4.ctex::
+Hills.png::CompressedTexture2D::307083263385684218::1761274272::1769480271::1::::<><><>0<>0<>ee7d92e4d79bd1b7664a1b35f72192c2<>res://.godot/imported/Hills.png-e1fd9d2e9ebb6e55ecb40267f0428840.ctex::
+Tilled Dirt.png::CompressedTexture2D::1468565427377954435::1688619300::1769480271::1::::<><><>0<>0<>9f41be8b85ef083cb0df810655d1831b<>res://.godot/imported/Tilled Dirt.png-38ce6d00421eed61192d2ed8b35ba985.ctex::
+Tilled_Dirt.png::CompressedTexture2D::238182159338853365::1719712818::1769480271::1::::<><><>0<>0<>535034fa8875cbd6c87edcbdae4768fb<>res://.godot/imported/Tilled_Dirt.png-d56f473ec2ceeffb355b78486bdd51ff.ctex::
+Tilled_Dirt_v2.png::CompressedTexture2D::3685155311848951682::1714524608::1769480271::1::::<><><>0<>0<>8fe2f0b5f671f5872c681d2b8b646e21<>res://.godot/imported/Tilled_Dirt_v2.png-769afe1b48d811839159e86d1b16b8ff.ctex::
+Tilled_Dirt_Wide.png::CompressedTexture2D::4073903827302084445::1719712778::1769480271::1::::<><><>0<>0<>880f1dd957d40df4de143e15ace3608d<>res://.godot/imported/Tilled_Dirt_Wide.png-a6bf28383521a6e9a5fe00097d8a57a1.ctex::
+Tilled_Dirt_Wide_v2.png::CompressedTexture2D::700174631981972006::1719713384::1769480271::1::::<><><>0<>0<>0b24cbfc31ec7a41c737551189977809<>res://.godot/imported/Tilled_Dirt_Wide_v2.png-21f9a09d35cfa270e6fca6bb72f46c13.ctex::
+Water.png::CompressedTexture2D::6822242990271336077::1640178522::1769480271::1::::<><><>0<>0<>1cc953b998a4a8c058882cec8b187ce9<>res://.godot/imported/Water.png-107302f57c2a828aaae45e017f971d5c.ctex::
+Wooden House.png::CompressedTexture2D::6375246656469345514::1640176446::1769480271::1::::<><><>0<>0<>d5c69759cab932212479c5d280af401a<>res://.godot/imported/Wooden House.png-f83f1d63da05dfb2c8e7cffb62bb5408.ctex::
+Wooden_House_Roof_Tilset.png::CompressedTexture2D::7967849781039400965::1721587644::1769480271::1::::<><><>0<>0<>2019510387db559f36a2c4e152c20252<>res://.godot/imported/Wooden_House_Roof_Tilset.png-401b8b9977f6601f172910de421b1cfa.ctex::
+Wooden_House_Walls_Tilset.png::CompressedTexture2D::1884197084134761229::1721160188::1769480271::1::::<><><>0<>0<>b1e180649a397536c178b3b444ad4375<>res://.godot/imported/Wooden_House_Walls_Tilset.png-4db180902850c533714e0ba9d79a017e.ctex::
